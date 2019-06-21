@@ -1,0 +1,1 @@
+Bienvenidos al wiki que versa sobre micropython y microbit.
