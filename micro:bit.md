@@ -1,1 +1,1 @@
-Welcome to the microbit wiki!
+Bienvenidos al Wiki que versa sobre Microbit en español.
