@@ -1,14 +1,13 @@
-# Hola Mundo
-Como es clásico en todos los lenguajes de programación y/o sistemas empezaremos por el Hola mundo de micropython en microbit.
-Antes de nada enseñaros la [dirección del editor de python para microbit](https://python.microbit.org/v/1.1).
-### Programa
-~~~
-from microbit import *
-display.scroll ("Hola Mundo")
-~~~
+# Micro:bit
+Este es un compendio de retos y ejercicios para aprender a manejar la placa microbit, tanto en python como en Makecode.
 
-En esta primera fila pone a disposición del programa la librería con instrucciones específicas para microbit.
-~~~
-from microbit import *
-~~~
-En la segunda fila usamos 
+## Retos
+|Lección|Nombre|
+|-|-|
+|1|[¿Qué es micro:bit?]()|
+|2||
+|3||
+|4||
+|5||
+|6||
+|7||
